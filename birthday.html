@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Olorato Molaletsi</title>
+        <link rel="stylesheet" href="styles.css">
+        </head>
+        <body>
+            <header>
+                <nav>
+     <a href="birthday.html">Happy Birthday</a>
+    <a href="growth.html">20 Years Of Growth</a>
+    <a href="form.html">Feedback</a>
+</nav>
+<h1 id="typing-headline">Happy Birthday Beyonceeeee!</h1>
+</div>
+</header>
+             <main>
+
+               <div class="slideshow-container">
+  <div class="mySlides">
+    <img src="images/slideshow 1.jpg" alt="Birthday Celebration" width="300">
+  </div>
+
+  <div class="mySlides">
+    <img src="images/slideshow 2.jpg" alt="Cake" width="300">
+  </div>
+
+  <div class="mySlides">
+    <img src="images/slideshow 3.jpg" alt="Friends Together" width="300">
+  </div>
+</div>
+
+<div class="mySlides">
+    <img src="images/slideshow 4.jpg" alt="Friends Together" width="300">
+  </div>
+</div>
+
+<div class="mySlides">
+    <img src="images/slideshow 5.jpg" alt="Friends Together" width="300">
+  </div>
+</div>
+
+<div class="mySlides">
+    <img src="images/slideshow 6.jpg" alt="Friends Together" width="300">
+  </div>
+</div>
+
+<script>
+let slideIndex = 0;
+showSlides();
+
+function showSlides() {
+  let slides = document.getElementsByClassName("mySlides");
+  for (let i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  slideIndex++;
+  if (slideIndex > slides.length) {slideIndex = 1}    
+  slides[slideIndex-1].style.display = "block";  
+  setTimeout(showSlides, 3000); 
+}
+</script>
+
+<p>Today you add another year of growth and resilience. I pray the good Lord elevates you in all you do. You deserve joy that overflows, peace that stays and blessings that chase after you. May your day be filled with surprises, laughter and everything that makes you happy. Happy 20th birthday!</p>
+<div class="fun-fact-container">
+    <button id="reveal-fact">Click Here!</button>
+    <div id="fun-fact" class="hidden-fact">
+         I LOVE YOU SO MUCH❤️.
+</div>
+<h3>Cheers To Two Decades🥂</h3>
+<ul class="skills-list">
+    <p></p>
+    <p>To more money</p>
+    <p>To peace</p>
+    <p>To good health</p>
+    <p>To love</p>
+</ul>
+            </main>
+            <footer>
+                <p>&copy; By Tumelo Mesotlo.</p>
+            </footer>
+            <script src="script.js"></script>
+            <button id="back-to-top">↑</button>
+<script>
+  const backToTopBtn = document.getElementById("back-to-top");
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 200) { // show after scrolling 200px
+      backToTopBtn.style.display = "block";
+    } else {
+      backToTopBtn.style.display = "none";
+    }
+  });
+  backToTopBtn.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  document.getElementById("reveal-fact").addEventListener("click", function() {
+  const fact = document.querySelector(".hidden-fact");
+  fact.classList.toggle("show"); // toggles visibility
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+            <body style="background-image: url('images');"></body>
+        </body>
+</html> 
